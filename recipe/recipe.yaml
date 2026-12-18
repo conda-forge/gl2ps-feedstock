@@ -1,0 +1,56 @@
+schema_version: 1
+
+context:
+  version: "1.4.3"
+
+package:
+  name: gl2ps
+  version: ${{ version }}
+
+source:
+  url: http://geuz.org/gl2ps/src/gl2ps-${{ version }}.tgz
+  sha256: 2e0a5368917cf0e5467ba8618bc576f50ae9f316c61201635b09711c7908efcc
+  target_directory: source
+
+build:
+  number: 1
+
+requirements:
+  build:
+    - ${{ compiler('c') }}
+    - ${{ stdlib("c") }}
+    - cmake
+    - ninja
+    # Required for OpenGL support
+    # See https://conda-forge.org/docs/maintainer/knowledge_base.html?highlight=cdt#libgl
+  host:
+    - if: linux
+      then: xorg-libxfixes
+    - zlib
+    - libpng
+    - if: linux
+      then: libgl-devel
+  run_exports:
+    - ${{ pin_subpackage('gl2ps', upper_bound='x.x.x') }}
+
+tests:
+  - script:
+      - if: unix
+        then: test -f $PREFIX/lib/libgl2ps$SHLIB_EXT
+      - if: win
+        then: if not exist %LIBRARY_BIN%\\gl2ps.dll exit 1
+
+about:
+  license: LGPL-2.0-or-later
+  license_file: source/COPYING.LGPL
+  summary: OpenGL to PostScript Printing Library
+  description: |
+    This is GL2PS, an OpenGL to PostScript (and PDF, and SVG...) printing library.
+  homepage: http://geuz.org/gl2ps
+  repository: http://gitlab.onelab.info/gl2ps/gl2ps
+  documentation: http://geuz.org/gl2ps/#tth_sEc1
+
+extra:
+  recipe-maintainers:
+    - henryiii
+    - chrisburr
