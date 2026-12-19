@@ -3,18 +3,17 @@ About gl2ps-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/gl2ps-feedstock/blob/main/LICENSE.txt)
 
-Home: http://geuz.org/gl2ps
+Home: https://geuz.org/gl2ps/
 
 Package license: LGPL-2.0-or-later
 
 Summary: OpenGL to PostScript Printing Library
 
-Development: http://gitlab.onelab.info/gl2ps/gl2ps
+Development: https://gitlab.onelab.info/gl2ps/gl2ps
 
-Documentation: http://geuz.org/gl2ps/#tth_sEc1
+Documentation: https://geuz.org/gl2ps/#tth_sEc1
 
 This is GL2PS, an OpenGL to PostScript (and PDF, and SVG...) printing library.
-
 
 Current build status
 ====================
@@ -161,6 +160,7 @@ mamba repoquery depends gl2ps --channel conda-forge
 </details>
 
 
+
 About conda-forge
 =================
 
@@ -175,9 +175,7 @@ for each of the installable packages. Such a repository is known as a *feedstock
 A feedstock is made up of a conda recipe (the instructions on what and how to build
 the package) and the necessary configurations for automatic building using freely
 available continuous integration services. Thanks to the awesome service provided by
-[Azure](https://azure.microsoft.com/en-us/services/devops/), [GitHub](https://github.com/),
-[CircleCI](https://circleci.com/), [AppVeyor](https://www.appveyor.com/),
-[Drone](https://cloud.drone.io/welcome), and [TravisCI](https://travis-ci.com/)
+[Azure](https://azure.microsoft.com/en-us/services/devops/) and [GitHub](https://github.com/)
 it is possible to build and upload installable packages to the
 [conda-forge](https://anaconda.org/conda-forge) [anaconda.org](https://anaconda.org/)
 channel for Linux, Windows and OSX respectively.
