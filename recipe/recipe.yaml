@@ -36,6 +36,10 @@ tests:
         - gl2ps.h
       lib:
         - gl2ps
+      files:
+        not_exists:
+          - Library/README.txt
+          - Library/COPYING.LGPL
   - files:
       recipe:
         - test.c
