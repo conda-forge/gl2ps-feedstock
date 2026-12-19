@@ -3,15 +3,15 @@ About gl2ps-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/gl2ps-feedstock/blob/main/LICENSE.txt)
 
-Home: http://geuz.org/gl2ps
+Home: https://geuz.org/gl2ps/
 
 Package license: LGPL-2.0-or-later
 
 Summary: OpenGL to PostScript Printing Library
 
-Development: http://gitlab.onelab.info/gl2ps/gl2ps
+Development: https://gitlab.onelab.info/gl2ps/gl2ps
 
-Documentation: http://geuz.org/gl2ps/#tth_sEc1
+Documentation: https://geuz.org/gl2ps/#tth_sEc1
 
 This is GL2PS, an OpenGL to PostScript (and PDF, and SVG...) printing library.
 
