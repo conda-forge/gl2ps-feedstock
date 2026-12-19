@@ -59,8 +59,10 @@ tests:
           - test.exe
 
 about:
-  license: LGPL-2.0-or-later
-  license_file: source/COPYING.LGPL
+  license: LGPL-2.0-or-later OR LicenseRef-GL2PS
+  license_file:
+    - source/COPYING.LGPL
+    - source/COPYING.GL2PS
   summary: OpenGL to PostScript Printing Library
   description: |
     This is GL2PS, an OpenGL to PostScript (and PDF, and SVG...) printing library.
